@@ -1,0 +1,3 @@
+Run
+
+bash AL.sh

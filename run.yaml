@@ -1,0 +1,10 @@
+path: /home/eegrad/mdislam/Dataset/prairieDogRareSpotDataset
+train: images/run1_tiles
+val: images/run2_tiles
+test: images/run3_tiles
+
+names:
+  0: prairie_dog
+  1: burrow
+
+nc: 2
